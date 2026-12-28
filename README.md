@@ -1,6 +1,6 @@
 # Hi, I'm Pranav
 
-Second-year Computer Engineering student at Sinhgad College of Engineering, Pune, and founder of [BloomSpark](https://bloomspark.agency). I build AI agents, document workflows and automations, with a focus on models that run on your own machine.
+I try to solve real-world problems using agentic coding tools like Claude Code, Codex and OpenCode. I'm a second-year Computer Engineering student and the founder of [BloomSpark](https://bloomspark.agency), and I'm most interested in AI agents and models that run on your own machine.
 
 **Looking for AI engineering and agentic AI internships.** [Email me](mailto:pranav.kamalakar@gmail.com) · [LinkedIn](https://www.linkedin.com/in/pranavkamalakar) · [Portfolio](https://pranavkamalakar.github.io)
 
